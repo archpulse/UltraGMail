@@ -1,7 +1,7 @@
 # ╔══════════════════════════════════════════════════╗
 # ║  UltraGMail v3.0 — Makefile                      ║
-# ║  Arch Linux • GTK4 • libcurl • Pure C             ║
-# ║  + decode module, SQLite3, OpenSSL for IMAP IDLE  ║
+# ║  Arch Linux • GTK4 • libcurl • Pure C            ║
+# ║  + decode module, SQLite3, OpenSSL for IMAP IDLE ║
 # ╚══════════════════════════════════════════════════╝
 
 CC      = gcc
